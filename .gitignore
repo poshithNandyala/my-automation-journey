@@ -1,0 +1,39 @@
+# Node.js dependencies
+node_modules/
+
+# Playwright test results and cache
+01-browser-automation/test-results/
+01-browser-automation/.playwright/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+tmp/
+temp/
+
+# Optional package lock files if not committed
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
